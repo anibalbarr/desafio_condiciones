@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Desafío Condiciones JS</title>
+    <link rel="stylesheet" href="./assets/styles/styles.css" />
+  </head>
+  <body>
+    <div class="main-wrapper">
+      <h1>Desafío: Condiciones en JavaScript</h1>
+
+      <section class="container">
+        <h2>1. Borde</h2>
+        <div class="image-wrapper">
+          <img
+            id="imagen-clic"
+            class="img-desafio"
+            src="./assets/img/UDECHILE.png"
+            alt="Imagen 1"
+          />
+        </div>
+        <p>Haz clic en la imagen para activar/desactivar el borde.</p>
+      </section>
+
+      <section class="container">
+        <h2>2. Stickers</h2>
+        <div class="stickers-grid">
+          <div class="sticker-item">
+            <img
+              class="img-desafio img-sticker"
+              src="./assets/img/aranguiz.png"
+              alt="Sticker 1"
+            />
+            <input type="number" id="input1" value="0" min="0" />
+          </div>
+          <div class="sticker-item">
+            <img
+              class="img-desafio img-sticker"
+              src="./assets/img/montillo.png"
+              alt="Sticker 2"
+            />
+            <input type="number" id="input2" value="0" min="0" />
+          </div>
+          <div class="sticker-item">
+            <img
+              class="img-desafio img-sticker"
+              src="./assets/img/salas.png"
+              alt="Sticker 3"
+            />
+            <input type="number" id="input3" value="0" min="0" />
+          </div>
+        </div>
+        <p id="mensaje-stickers">Llevas 0 stickers</p>
+        <button onclick="verificarStickers()">Verificar Cantidad</button>
+      </section>
+
+      <section class="container">
+        <h2>3. Password</h2>
+        <div class="password-selectors">
+          <select id="select1"></select>
+          <select id="select2"></select>
+          <select id="select3"></select>
+        </div>
+        <button onclick="validarPassword()">Ingresar</button>
+        <p id="mensaje-password"></p>
+      </section>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
